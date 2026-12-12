@@ -1,33 +1,56 @@
 <div align="center">
 
-# Hey, I'm Aayush 👋
+<img src="https://raw.githubusercontent.com/Aayux723/Aayux723/main/profile/banner.svg" alt="Aayush — building ideas into working systems" width="100%" />
 
-### I build software at the intersection of systems, AI, and real-world problems.
+<br />
 
-[![GitHub](https://img.shields.io/badge/GitHub-Aayux723-181717?style=for-the-badge&logo=github)](https://github.com/Aayux723)
-[![Focus](https://img.shields.io/badge/Currently%20exploring-AI%20%7C%20CUDA%20%7C%20systems-7c3aed?style=for-the-badge)](https://github.com/Aayux723?tab=repositories)
+**I like building where systems, AI, and real-world problems meet.**
+
+[![GitHub](https://img.shields.io/badge/GitHub-Aayux723-18243A?style=flat-square&logo=github&logoColor=white)](https://github.com/Aayux723)
+[![Focus](https://img.shields.io/badge/Exploring-AI%20%2F%20CUDA%20%2F%20systems-6558C7?style=flat-square)](https://github.com/Aayux723?tab=repositories)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/aayush-anand723)
 
 </div>
 
 ---
 
-## What I like building
+## ✦ What I’m into
 
-- **Efficient AI systems** — experimenting with low-bit inference, native extensions, and GPU kernels.
-- **Machine learning** — turning core ML ideas into reproducible experiments and useful tools.
-- **Blockchain applications** — exploring transparent, verifiable systems and smart contracts.
-- **Tools for real-world workflows** — from healthcare data to rail and event operations.
+**Efficient AI** · low-bit inference, native extensions, GPU kernels  
+**Machine learning** · experiments that are clean, reproducible, and useful  
+**Applied software** · healthcare data, rail workflows, and event operations  
+**Web3** · smart contracts and transparent, verifiable applications
 
-## Featured work
+## ⌘ Selected builds
 
-| Project | What it does |
-| --- | --- |
-| [BitCompute](https://github.com/Aayux723/BitCompute-) | A native C++/CUDA engine for ternary matrix multiplication and memory-efficient LLM experiments. |
-| [BharatVote](https://github.com/Aayux723/BharatVote) | A decentralized voting proof of concept on Polygon Amoy, built with Solidity and Next.js. |
-| [ML Lab](https://github.com/Aayux723/ML-lab-) | Hands-on, reproducible implementations of classical machine learning experiments. |
-| [Rail SIH](https://github.com/Aayux723/Rail-SIH) | A rail-focused project developed for a Smart India Hackathon. |
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <strong><a href="https://github.com/Aayux723/BitCompute-">⚡ BitCompute</a></strong><br />
+      Native C++/CUDA ternary matrix multiplication for memory-efficient LLM experiments.<br /><br />
+      <sub>C++ · CUDA · PyTorch</sub>
+    </td>
+    <td width="50%" valign="top">
+      <strong><a href="https://github.com/Aayux723/BharatVote">◈ BharatVote</a></strong><br />
+      A Polygon Amoy voting proof of concept focused on transparent, verifiable ballots.<br /><br />
+      <sub>Solidity · Next.js · Web3</sub>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <strong><a href="https://github.com/Aayux723/ML-lab-">⌁ ML Lab</a></strong><br />
+      Reproducible implementations of core machine learning experiments, from regression to clustering.<br /><br />
+      <sub>Python · scikit-learn · data visualization</sub>
+    </td>
+    <td width="50%" valign="top">
+      <strong><a href="https://github.com/Aayux723/MedClean-">✳ MedClean</a></strong><br />
+      Exploring medical imaging artifacts in DICOM data with a machine learning approach.<br /><br />
+      <sub>Python · DICOM · machine learning</sub>
+    </td>
+  </tr>
+</table>
 
-## Tools I work with
+## ◉ Tools on my workbench
 
 <div align="center">
 
@@ -36,22 +59,17 @@
 ![CUDA](https://img.shields.io/badge/CUDA-76B900?style=flat-square&logo=nvidia&logoColor=white)
 ![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=flat-square&logo=pytorch&logoColor=white)
 ![Solidity](https://img.shields.io/badge/Solidity-363636?style=flat-square&logo=solidity&logoColor=white)
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
 ![Next.js](https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=next.js&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
 
 </div>
 
-## A little about how I work
+## ↗ A bit about my approach
 
-I enjoy getting below the surface: understanding how a model uses memory, how a system behaves under real constraints, and how an idea can become a working prototype. I like learning by building, measuring, and iterating.
-
-## Find me
-
-- GitHub: [@Aayux723](https://github.com/Aayux723)
-- Explore my repositories: [github.com/Aayux723?tab=repositories](https://github.com/Aayux723?tab=repositories)
+I enjoy getting below the surface: understanding how a model uses memory, how a system behaves under real constraints, and how an idea becomes a working prototype. I learn by **building, measuring, and iterating**.
 
 <div align="center">
 
-*Always learning. Always building.*
+**Thanks for stopping by** · [Browse all repositories →](https://github.com/Aayux723?tab=repositories)
 
 </div>
