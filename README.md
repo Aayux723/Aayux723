@@ -4,48 +4,37 @@
 
 <br />
 
-**I like building where systems, AI, and real-world problems meet.**
+### I build efficient AI and practical automation.
+
+**From low-level GPU experiments to AI-powered workflows that solve everyday problems.**
 
 [![GitHub](https://img.shields.io/badge/GitHub-Aayux723-18243A?style=flat-square&logo=github&logoColor=white)](https://github.com/Aayux723)
-[![Focus](https://img.shields.io/badge/Exploring-AI%20%2F%20CUDA%20%2F%20systems-6558C7?style=flat-square)](https://github.com/Aayux723?tab=repositories)
+[![Focus](https://img.shields.io/badge/Focus-AI%20%26%20Automation-6558C7?style=flat-square)](https://github.com/Aayux723?tab=repositories)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/aayush-anand723)
 
 </div>
 
 ---
 
-## ✦ What I’m into
+## ✦ What I’m exploring
 
-**Efficient AI** · low-bit inference, native extensions, GPU kernels  
-**Machine learning** · experiments that are clean, reproducible, and useful  
-**Applied software** · healthcare data, rail workflows, and event operations  
-**Web3** · smart contracts and transparent, verifiable applications
+**Efficient AI** · model performance, memory use, and GPU computing  
+**Applied AI** · turning messy inputs into useful, structured data  
+**Business automation** · connecting people, messages, and ERP workflows
 
 ## ⌘ Selected builds
 
 <table>
   <tr>
     <td width="50%" valign="top">
-      <strong><a href="https://github.com/Aayux723/BitCompute-">⚡ BitCompute</a></strong><br />
-      Native C++/CUDA ternary matrix multiplication for memory-efficient LLM experiments.<br /><br />
+      <h3><a href="https://github.com/Aayux723/BitCompute-">⚡ BitCompute</a></h3>
+      <p>Native C++/CUDA ternary matrix multiplication for memory-efficient LLM experiments.</p>
       <sub>C++ · CUDA · PyTorch</sub>
     </td>
     <td width="50%" valign="top">
-      <strong><a href="https://github.com/Aayux723/BharatVote">◈ BharatVote</a></strong><br />
-      A Polygon Amoy voting proof of concept focused on transparent, verifiable ballots.<br /><br />
-      <sub>Solidity · Next.js · Web3</sub>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <strong><a href="https://github.com/Aayux723/ML-lab-">⌁ ML Lab</a></strong><br />
-      Reproducible implementations of core machine learning experiments, from regression to clustering.<br /><br />
-      <sub>Python · scikit-learn · data visualization</sub>
-    </td>
-    <td width="50%" valign="top">
-      <strong><a href="https://github.com/Aayux723/MedClean-">✳ MedClean</a></strong><br />
-      Exploring medical imaging artifacts in DICOM data with a machine learning approach.<br /><br />
-      <sub>Python · DICOM · machine learning</sub>
+      <h3><a href="https://github.com/Aayux723/Odoo-wts-">✳ Odoo-wts</a></h3>
+      <p>WhatsApp-to-Odoo order automation: Gemini Vision turns messages and order images into structured sales orders.</p>
+      <sub>Python · FastAPI · Gemini · Odoo</sub>
     </td>
   </tr>
 </table>
@@ -58,15 +47,15 @@
 ![C++](https://img.shields.io/badge/C%2B%2B-00599C?style=flat-square&logo=c%2B%2B&logoColor=white)
 ![CUDA](https://img.shields.io/badge/CUDA-76B900?style=flat-square&logo=nvidia&logoColor=white)
 ![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=flat-square&logo=pytorch&logoColor=white)
-![Solidity](https://img.shields.io/badge/Solidity-363636?style=flat-square&logo=solidity&logoColor=white)
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
-![Next.js](https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=next.js&logoColor=white)
+![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white)
+![Odoo](https://img.shields.io/badge/Odoo-714B67?style=flat-square&logo=odoo&logoColor=white)
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
 
 </div>
 
-## ↗ A bit about my approach
+## ↗ How I like to build
 
-I enjoy getting below the surface: understanding how a model uses memory, how a system behaves under real constraints, and how an idea becomes a working prototype. I learn by **building, measuring, and iterating**.
+I like understanding what happens beneath the surface, then shaping that knowledge into something useful. My process is simple: **build, measure, improve**.
 
 <div align="center">
 
